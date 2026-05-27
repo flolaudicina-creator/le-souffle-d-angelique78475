@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Le souffle d'angélique</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#f7f0ea;
+color:#4b3b35;
+line-height:1.7;
+}
+
+nav{
+position:sticky;
+top:0;
+z-index:1000;
+background:#fffaf6;
+padding:15px;
+text-align:center;
+box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+nav a{
+margin:0 12px;
+color:#7b5b4d;
+text-decoration:none;
+font-weight:bold;
+}
+
+header{
+min-height:90vh;
+background:
+linear-gradient(rgba(247,240,234,0.45),rgba(247,240,234,0.88)),
+url("https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:30px;
+}
+
+header h1{
+font-size:55px;
+color:#6d4c41;
+margin-bottom:10px;
+}
+
+header p{
+font-size:22px;
+}
+
+.btn{
+display:inline-block;
+background:#8b6b5e;
+color:white;
+padding:14px 28px;
+border-radius:30px;
+text-decoration:none;
+margin:10px;
+}
+
+section{
+max-width:1100px;
+margin:auto;
+padding:70px 20px;
+}
+
+h2{
+text-align:center;
+color:#7b5b4d;
+font-size:34px;
+margin-bottom:35px;
+}
+
+.intro{
+text-align:center;
+font-size:18px;
+max-width:850px;
+margin:auto;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+gap:25px;
+justify-content:center;
+}
+
+.card{
+background:#fffaf6;
+width:260px;
+padding:28px;
+border-radius:25px;
+box-shadow:0 5px 18px rgba(0,0,0,0.10);
+text-align:center;
+}
+
+.card h3{
+color:#7b5b4d;
+}
+
+.rdv{
+background:#ead8cf;
+border-radius:30px;
+text-align:center;
+padding:50px 20px;
+}
+
+.tarifs table{
+width:100%;
+border-collapse:collapse;
+background:#fffaf6;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 5px 18px rgba(0,0,0,0.08);
+}
+
+.tarifs th,.tarifs td{
+padding:15px;
+border-bottom:1px solid #ead8cf;
+text-align:left;
+}
+
+.tarifs th{
+background:#8b6b5e;
+color:white;
+}
+
+.contact{
+background:#e8d8cf;
+text-align:center;
+padding:60px 20px;
+}
+
+.contact a{
+color:#6d4c41;
+font-weight:bold;
+text-decoration:none;
+}
+
+footer{
+background:#7b5b4d;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+@media(max-width:700px){
+header h1{font-size:38px;}
+nav a{display:block;margin:8px;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#rdv">Prendre rendez-vous</a>
+<a href="#prestations">Prestations</a>
+<a href="#tarifs">Tarifs</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<header>
+<div>
+<h1>Le souffle d'angélique</h1>
+<p>Sophrologie • TDAH • Head Spa • Massage oriental • Kobido</p>
+<a class="btn" href="#rdv">Prendre rendez-vous</a>
+<a class="btn" href="#prestations">Voir les prestations</a>
+</div>
+</header>
+
+<section>
+<h2>Bienvenue</h2>
+<div class="intro">
+<p>
+Bienvenue chez <strong>Le souffle d'angélique</strong>, un espace zen et bienveillant dédié au bien-être du corps et de l'esprit.
+</p>
+<p>
+J'accompagne les enfants, adolescents et adultes grâce à la sophrologie, avec une spécialisation dans l'accompagnement du TDAH, mais aussi pour toute personne souhaitant retrouver calme, équilibre et sérénité.
+</p>
+<p>
+Je propose également des prestations de bien-être : Head Spa japonais, massage oriental et Kobido.
+</p>
+</div>
+</section>
+
+<section id="rdv" class="rdv">
+<h2>Prendre rendez-vous</h2>
+<p>Pour une séance de sophrologie, un massage bien-être ou un renseignement, contactez-moi directement.</p>
+<p><strong>📍 Meynes, Gard</strong></p>
+<p><strong>📞 06 98 21 13 40</strong></p>
+<p><strong>📧 angelique.sophrologie@outlook.fr</strong></p>
+<a class="btn" href="tel:0698211340">Appeler maintenant</a>
+<a class="btn" href="mailto:angelique.sophrologie@outlook.fr">Envoyer un mail</a>
+</section>
+
+<section id="prestations">
+<h2>Mes prestations</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🌿 Sophrologie</h3>
+<p>Gestion du stress, des émotions, du sommeil, confiance en soi, relaxation et mieux-être au quotidien.</p>
+</div>
+
+<div class="card">
+<h3>🧠 Accompagnement TDAH</h3>
+<p>Un accompagnement doux pour mieux gérer l'agitation, les émotions, la concentration et retrouver des repères.</p>
+</div>
+
+<div class="card">
+<h3>💆 Head Spa Japonais</h3>
+<p>Un soin relaxant du cuir chevelu pour relâcher les tensions, apaiser le mental et lâcher prise.</p>
+</div>
+
+<div class="card">
+<h3>✨ Massage Oriental</h3>
+<p>Un massage enveloppant et relaxant pour favoriser la détente, le relâchement et le bien-être général.</p>
+</div>
+
+<div class="card">
+<h3>🌸 Kobido</h3>
+<p>Massage visage japonais pour détendre les traits, illuminer le teint et offrir une parenthèse cocooning.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Pour qui ?</h2>
+<div class="intro">
+<p>
+Enfants, adolescents, adultes, parents, personnes concernées par le TDAH, personnes stressées, fatiguées ou simplement en besoin d'une pause.
+</p>
+</div>
+</section>
+
+<section>
+<h2>Mon approche</h2>
+<div class="intro">
+<p>
+Chaque personne est unique. Je vous accueille avec douceur, écoute et bienveillance afin de vous accompagner à votre rythme vers plus d'apaisement, de confiance et de mieux-être.
+</p>
+</div>
+</section>
+
+<section id="tarifs" class="tarifs">
+<h2>Tarifs</h2>
+
+<table>
+<tr>
+<th>Prestation</th>
+<th>Durée</th>
+<th>Tarif</th>
+</tr>
+<tr>
+<td>Massage oriental</td>
+<td>30 min</td>
+<td>55 €</td>
+</tr>
+<tr>
+<td>Massage oriental</td>
+<td>45 min</td>
+<td>40 €</td>
+</tr>
+<tr>
+<td>Massage oriental</td>
+<td>1h</td>
+<td>70 €</td>
+</tr>
+<tr>
+<td>Kobido</td>
+<td>30 min</td>
+<td>45 €</td>
+</tr>
+<tr>
+<td>Kobido</td>
+<td>45 min</td>
+<td>60 €</td>
+</tr>
+<tr>
+<td>Kobido</td>
+<td>1h</td>
+<td>75 €</td>
+</tr>
+<tr>
+<td>Head Spa</td>
+<td>45 min</td>
+<td>60 €</td>
+</tr>
+<tr>
+<td>Head Spa</td>
+<td>1h</td>
+<td>85 €</td>
+</tr>
+</table>
+</section>
+
+<div class="contact" id="contact">
+<h2>Contact</h2>
+
+<p>📍 Meynes, Gard</p>
+<p>📞 <a href="tel:0698211340">06 98 21 13 40</a></p>
+<p>📧 <a href="mailto:angelique.sophrologie@outlook.fr">angelique.sophrologie@outlook.fr</a></p>
+
+<p>
+Facebook :
+<a href="https://www.facebook.com/profile.php?id=61586506709723" target="_blank">
+Le souffle d'angélique
+</a>
+</p>
+
+<p>
+Instagram :
+<a href="https://www.instagram.com/souffledangelique/" target="_blank">
+@souffledangelique
+</a>
+</p>
+</div>
+
+<footer>
+<h3>Le souffle d'angélique</h3>
+<p>Sophrologie • TDAH • Head Spa • Massage oriental • Kobido</p>
+<p>© 2026 - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
